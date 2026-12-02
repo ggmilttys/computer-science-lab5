@@ -339,3 +339,4 @@ flowchart LR
 5. Atlassian. Automation, Power-Ups, and integrations: https://support.atlassian.com/trello/docs/automation-power-ups-and-integrations/
 6. Государственный Зеленоградский историко-краеведческий музей. Официальный сайт: https://zelmuzeum.ru/
 
+..
